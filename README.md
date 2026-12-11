@@ -12,7 +12,7 @@ The number of Team Pass holders expected at later games depends on the tournamen
 
 The figure shows the 16-team bracket, game numbers, and single-game ticket prices used in the project.
 
-![March Madness tournament bracket and game ticket prices](baseline-model/assets/march-madness-bracket.png)
+<img src="baseline-model/assets/march-madness-bracket.png" alt="March Madness tournament bracket" width="520" height="595">
 
 *Figure 1. Tournament bracket and game ticket prices from the project assignment.*
 
