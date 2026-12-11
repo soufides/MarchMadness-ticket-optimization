@@ -6,4 +6,4 @@ Part G studies the ticket plan when Michigan is assumed to win the tournament. T
 
 | File | Description |
 | --- | --- |
-| `known_champion_michigan.py` | Optimization model with Michigan fixed as the champion |
+| `known_champion.py` | Optimization model with Michigan fixed as the champion |
